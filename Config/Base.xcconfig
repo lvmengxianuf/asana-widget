@@ -1,0 +1,8 @@
+// Shared build settings.
+// Put your own signing team and bundle ID prefix in Config/Local.xcconfig
+// (copy Local.xcconfig.example). That file is git-ignored.
+
+DEVELOPMENT_TEAM =
+BUNDLE_ID_PREFIX = com.example.asanawidget
+
+#include? "Local.xcconfig"

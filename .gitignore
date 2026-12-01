@@ -1,0 +1,12 @@
+# Local signing settings (team ID, bundle ID)
+Config/Local.xcconfig
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# macOS
+.DS_Store

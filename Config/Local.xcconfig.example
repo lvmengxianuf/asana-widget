@@ -1,0 +1,8 @@
+// Copy this file to Config/Local.xcconfig and fill in your own values.
+
+// Your team ID: Xcode → Settings → Apple Accounts → select your team.
+// A free "Personal Team" works.
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Must be unique to you, e.g. com.yourname.asanawidget
+BUNDLE_ID_PREFIX = com.yourname.asanawidget
