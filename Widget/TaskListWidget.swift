@@ -44,6 +44,8 @@ struct TaskListWidgetView: View {
             }
             .frame(width: geo.size.width, height: geo.size.height, alignment: .topLeading)
         }
+        // Clicks outside a task, checkbox or + open this list in Asana.
+        .widgetURL(Links.home(projectGID: entry.kind == .project ? entry.projectGID : nil, workspaceGID: entry.workspaceGID))
     }
 
     private var header: some View {

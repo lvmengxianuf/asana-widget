@@ -38,5 +38,17 @@ enum Links {
         return c.url!
     }
 
+    /// Clicking the widget outside a task or button: open this list in Asana.
+    static func home(projectGID: String?, workspaceGID: String?) -> URL {
+        var c = URLComponents()
+        c.scheme = AppConfig.urlScheme
+        c.host = "home"
+        var items: [URLQueryItem] = []
+        if let workspaceGID { items.append(URLQueryItem(name: "workspace", value: workspaceGID)) }
+        if let projectGID { items.append(URLQueryItem(name: "project", value: projectGID)) }
+        c.queryItems = items.isEmpty ? nil : items
+        return c.url!
+    }
+
     static let settings = URL(string: "\(AppConfig.urlScheme)://settings")!
 }

@@ -42,6 +42,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             showQuickAdd(projectGID: q["project"], projectName: q["projectName"], workspaceGID: q["workspace"])
         case "open":
             if let s = q["url"], let web = URL(string: s) { TaskOpener.open(web) }
+        case "home":
+            Task { await TaskOpener.openList(projectGID: q["project"], workspaceGID: q["workspace"]) }
         case "settings":
             showSettings()
         default:

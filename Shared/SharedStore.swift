@@ -37,6 +37,15 @@ enum SharedStore {
         workspaces.first { $0.gid == gid }?.name
     }
 
+    /// gid of "My Tasks" per workspace; it never changes, so it is fetched once.
+    static func userTaskListGID(workspace: String) -> String? {
+        defaults.string(forKey: "userTaskList-\(workspace)")
+    }
+
+    static func setUserTaskListGID(_ gid: String, workspace: String) {
+        defaults.set(gid, forKey: "userTaskList-\(workspace)")
+    }
+
     // MARK: - Project names (so the widget config still shows names offline)
 
     static func rememberProjects(_ projects: [AsanaProject]) {

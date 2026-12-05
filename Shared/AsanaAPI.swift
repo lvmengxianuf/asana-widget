@@ -124,6 +124,12 @@ struct AsanaAPI: Sendable {
         return list.filter { $0.completed != true }
     }
 
+    /// The "My Tasks" list of the current user in a workspace.
+    func userTaskList(workspace: String) async throws -> AsanaRef {
+        let env: Envelope<AsanaRef> = try await send("/users/me/user_task_list", query: ["workspace": workspace, "opt_fields": "name"])
+        return env.data
+    }
+
     func project(_ gid: String) async throws -> AsanaProject {
         let env: Envelope<AsanaProject> = try await send("/projects/\(gid)", query: ["opt_fields": "name"])
         return env.data

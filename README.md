@@ -14,6 +14,7 @@ A native macOS desktop widget for [Asana](https://asana.com) tasks, in the style
 - **Subtasks** are indented under their parent; tasks are sorted by due date, with overdue dates in red
 - **Quick add**: click **+** on the widget, or press **⌃⌥A** anywhere
 - **Click a task** to open it in the Asana desktop app (or the browser if the app isn't installed)
+- **Click anywhere else on the widget** to open the same list in Asana — the project, or My Tasks for that workspace
 - English and Simplified Chinese, following the system language
 
 ## Requirements
